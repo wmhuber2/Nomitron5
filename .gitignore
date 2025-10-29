@@ -1,0 +1,9 @@
+
+data/*Backups
+*.secret
+*.yml
+*.csv
+*.test
+*Log.txt
+DiscordBot_Data.yml
+__pycache__
